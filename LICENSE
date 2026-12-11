@@ -1,0 +1,22 @@
+Copyright (c) 2026 croudloud. All rights reserved.
+
+Gastro App, including its source code, design, text, illustrations and the
+compiled Android application (APK), is proprietary software.
+
+No license is granted to copy, modify, merge, publish, distribute, sublicense,
+sell, or create derivative works of this software or any part of it, except
+with prior written permission from the copyright holder.
+
+Where the copyright holder publishes the compiled APK, it may be downloaded and
+installed on your own devices for personal, non-commercial use only. Except as
+permitted by applicable law, you may not decompile, disassemble or reverse
+engineer it, and you may not redistribute it.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING
+FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.
+
+Third-party components keep their own licenses. See licenses/ (https://croudloud.github.io/gastro-app-releases/licenses/)
+and assets/NOTICES.txt inside the APK.
