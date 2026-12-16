@@ -26,47 +26,50 @@
 <body>
 <main>
   <h1>Gastro App</h1>
-  <p class="muted">Política de privacidad · Privacy policy<br>Última actualización / Last updated: 11 Dec 2026 (rev. 3)</p>
+  <p class="muted">Política de privacidad · Privacy policy<br>Última actualización / Last updated: 16 Dec 2026 (rev. 4)</p>
   <nav><a href="#es">Español</a><a href="#en">English</a></nav>
 
   <section id="es" lang="es">
     <h2>Política de privacidad</h2>
-    <p>Gastro App es una app para descubrir restaurantes cerca de ti, organizar planes con amigos y acumular puntos. La desarrolla un particular con sede en Madrid (España), que es el responsable del tratamiento. Esta política explica qué datos usa la app, para qué y qué derechos tienes.</p>
+    <p>Gastro App es una app para descubrir restaurantes abiertos cerca de ti, guardar favoritos y organizar planes con amigos. La desarrolla un particular con sede en Madrid (España), que es el responsable del tratamiento. Esta política explica qué datos usa la app, para qué y qué derechos tienes.</p>
 
     <h3>Datos que tratamos</h3>
     <table>
       <tr><th>Dato</th><th>Para qué</th><th>Dónde</th></tr>
-      <tr><td>Cuenta de Google: identificador, nombre, email y foto de perfil (solo si inicias sesión)</td><td>Identificarte y guardar tus datos a tu nombre, para que cada persona tenga los suyos y no se pierdan al cambiar de móvil</td><td>Google Firebase Authentication</td></tr>
-      <tr><td>Datos de la app: puntos, nivel, favoritos, planes, gastos compartidos, nombres y teléfonos de los invitados que añadas, sellos y cupones</td><td>Sincronizarlos entre tus dispositivos</td><td>En tu móvil y, si inicias sesión, en Google Cloud Firestore (región europe-southwest1, Madrid)</td></tr>
-      <tr><td>Ubicación aproximada (si das permiso)</td><td>Buscar restaurantes en el radio que elijas. La posición se envía solo para la búsqueda y no se guarda en tu cuenta</td><td>Versión de Google Play: Overpass API (OpenStreetMap, servidor de FOSSGIS e.V., Alemania) y, cuando abres las fotos de Google, Google Maps Platform; en ambos casos con la posición redondeada a unos 100 m. Versión instalada fuera de Google Play: no se envía (muestra locales de ejemplo)</td></tr>
-      <tr><td>Fotos y datos de Google Maps (solo versión de Google Play, cuando abres la lista o la ficha con fotos)</td><td>Mostrar fotos, valoración y horario reales del local. Lo muestra un componente de Google dentro de la app: zona de búsqueda, radio, tipo de cocina, identificador del local y, en «Elige por mí», nombre y coordenadas del local elegido. El propio componente envía además a Google datos técnicos: modelo y sistema del móvil, versión del componente, dirección IP, un identificador del componente propio de esta app e informes de fallos</td><td>Google Maps Platform (Places SDK for Android). Google trata estos datos como responsable independiente según su <a href="https://policies.google.com/privacy">Política de privacidad</a>. Al usar estas fichas aceptas también los <a href="https://maps.google.com/help/terms_maps/">Términos adicionales de Google Maps/Google Earth</a></td></tr>
-      <tr><td>Verificación de la app (solo versión de Google Play, con las fotos de Google)</td><td>Comprobar que las peticiones vienen de la app original y no de una copia, para evitar abusos y costes. Incluye datos de la app (paquete, versión, firma) y un certificado de integridad del dispositivo</td><td>Google Firebase App Check y Google Play Integrity</td></tr>
-      <tr><td>Pasos (si activas el contador; no existe en la versión de Google Play)</td><td>Convertir pasos en puntos. El recuento se lee del sensor del móvil</td><td>Solo en tu móvil y, como puntos, en tus datos de la app</td></tr>
+      <tr><td>Ubicación aproximada (si das permiso): el centro de búsqueda redondeado a unos 100 m, el radio y los tipos de local</td><td>Buscar restaurantes cerca de ti. Tu posición exacta se queda en el móvil: las distancias se calculan en la app. Sin permiso, la app usa un punto fijo de Madrid</td><td>Nuestro servidor intermedio (Google Cloud Functions, región europe-west1, Bélgica), que consulta Google Places API con una clave que nunca está en la app. El servidor no guarda tu posición ni la búsqueda</td></tr>
+      <tr><td>Identificadores de Google de los locales que ves, abres o guardas</td><td>Mostrar la ficha, el horario y las fotos del local</td><td>Nuestro servidor intermedio y Google Places API</td></tr>
+      <tr><td>Fotos de los locales: tu dirección IP y la dirección de la foto</td><td>Mostrar la foto. El móvil la descarga directamente de Google</td><td>Google (lh3.googleusercontent.com)</td></tr>
+      <tr><td>Datos de Google Maps: nombre, valoración, horario, fotos y autor de cada foto</td><td>Mostrarte el local. No guardamos estos datos: se piden de nuevo cada vez y solo se conservan en memoria mientras usas la app</td><td>Google Maps Platform (Places API). Google trata los datos que recibe como responsable independiente según su <a href="https://policies.google.com/privacy">Política de privacidad</a>. Al usar la app aceptas también los <a href="https://maps.google.com/help/terms_maps/">Términos adicionales de Google Maps/Google Earth</a></td></tr>
+      <tr><td>Nombre de tu zona y texto que escribes en «Buscar en otra zona» (solo al pulsar Buscar)</td><td>Mostrar el nombre de tu zona en la cabecera y convertir el lugar escrito en coordenadas</td><td>Servicio de geocodificación de Android (servicio del sistema de Google Play services). No lo guardamos</td></tr>
+      <tr><td>Verificación de la app: paquete, versión, firma y un certificado de integridad del dispositivo</td><td>Comprobar que las peticiones vienen de la app original y no de una copia, para evitar abusos y costes</td><td>Google Firebase App Check y Google Play Integrity</td></tr>
+      <tr><td>Cuenta de Google: identificador, nombre, email y foto de perfil (solo si inicias sesión)</td><td>Identificarte y guardar tus datos a tu nombre, para que no se pierdan al cambiar de móvil</td><td>Google Firebase Authentication</td></tr>
+      <tr><td>Datos de la app: favoritos (solo el identificador de Google de cada local), planes con sus importes, nombres y teléfonos de los invitados que añadas, y ajustes</td><td>Guardarlos y, si inicias sesión, sincronizarlos entre tus dispositivos</td><td>En tu móvil y, si inicias sesión, en Google Cloud Firestore (región europe-southwest1, Madrid)</td></tr>
       <tr><td>Contacto que eliges en la agenda</td><td>Añadir un invitado a un plan. La app solo lee el contacto que seleccionas, nunca toda la agenda</td><td>En tus datos de la app</td></tr>
-      <tr><td>Dirección IP y datos técnicos de la petición</td><td>Comprobar si hay una versión nueva de la app (solo en la versión instalada fuera de Google Play)</td><td>GitHub</td></tr>
+      <tr><td>Registros técnicos de las peticiones al servidor intermedio (dirección IP, fecha, resultado)</td><td>Seguridad y diagnóstico de errores. No incluyen tu posición ni tu cuenta</td><td>Google Cloud Logging, se borran a los 30 días</td></tr>
     </table>
 
     <h3>Lo que no hacemos</h3>
     <ul>
       <li>No vendemos tus datos. Solo se envían a los servicios de la tabla de arriba, para que la app funcione.</li>
       <li>No hay publicidad ni seguimiento publicitario.</li>
-      <li>No usamos analítica de terceros.</li>
+      <li>No usamos analítica ni informes de fallos de terceros.</li>
+      <li>No guardamos tu posición ni tu historial de búsquedas.</li>
     </ul>
 
     <h3>Base legal</h3>
-    <p>Ejecución del servicio que pides al usar la app (art. 6.1.b RGPD) y tu consentimiento para los permisos opcionales de ubicación, actividad física y contactos (art. 6.1.a RGPD), que puedes retirar en cualquier momento desde los ajustes de Android.</p>
+    <p>Ejecución del servicio que pides al usar la app (art. 6.1.b RGPD), nuestro interés legítimo en proteger el servicio frente a abusos (verificación de la app y registros técnicos, art. 6.1.f RGPD) y tu consentimiento para los permisos opcionales de ubicación y contactos (art. 6.1.a RGPD), que puedes retirar en cualquier momento desde los ajustes de Android.</p>
 
     <h3>Proveedores</h3>
-    <p>Google (Firebase Authentication, Cloud Firestore y Firebase App Check) actúa como encargado del tratamiento. Para Google Maps Platform, Google es responsable independiente de los datos que recibe. En la versión de Google Play, las búsquedas de restaurantes se hacen en OpenStreetMap a través de Overpass API y las fotos de los locales las muestra Google Maps. Los datos de la cuenta se guardan en la Unión Europea. Google puede tratar datos fuera de la UE con las garantías de las cláusulas contractuales tipo. GitHub sirve las actualizaciones de la app.</p>
+    <p>Google (Firebase Authentication, Cloud Firestore, Firebase App Check, Cloud Functions y Cloud Logging) actúa como encargado del tratamiento. Para Google Maps Platform, Google es responsable independiente de los datos que recibe. Los datos de la cuenta se guardan en la Unión Europea. Google puede tratar datos fuera de la UE con las garantías de las cláusulas contractuales tipo.</p>
 
     <h3>Conservación</h3>
-    <p>Tus datos se guardan mientras mantengas tu cuenta. Si cierras sesión, los datos se quedan en la nube para cuando vuelvas a entrar. Puedes borrar tu cuenta y todos sus datos desde la app o como se explica en <a href="../delete-account/">Borrar mi cuenta</a>; se eliminan en un plazo máximo de 30 días.</p>
+    <p>Tus datos de la app se guardan mientras mantengas tu cuenta. Si cierras sesión, se quedan en la nube para cuando vuelvas a entrar. Puedes borrar tu cuenta y todos sus datos desde la app (Cuenta &gt; Borrar mi cuenta) o como se explica en <a href="../delete-account/">Borrar mi cuenta</a>; se eliminan en un plazo máximo de 30 días.</p>
 
     <h3>Tus derechos</h3>
     <p>Puedes pedir acceso, rectificación, borrado, portabilidad, limitación u oposición. Para pedirlo, o para cualquier duda sobre privacidad, escribe a <a href="mailto:hello@kodebrands.com">hello@kodebrands.com</a> o abre una solicitud en <a href="https://github.com/croudloud/gastro-app-releases/issues">github.com/croudloud/gastro-app-releases/issues</a> sin incluir datos personales en ella. Te responderemos para verificar tu cuenta. También puedes reclamar ante la Agencia Española de Protección de Datos (<a href="https://www.aepd.es">aepd.es</a>).</p>
 
     <h3>Menores</h3>
-    <p>La app no está dirigida a menores de 14 años.</p>
+    <p>La app está dirigida a mayores de 18 años.</p>
 
     <h3>Cambios</h3>
     <p>Si esta política cambia, actualizaremos la fecha de arriba y, si el cambio es importante, lo avisaremos en la app.</p>
@@ -76,42 +79,45 @@
 
   <section id="en" lang="en">
     <h2>Privacy policy</h2>
-    <p>Gastro App helps you discover restaurants near you, plan meals with friends and earn points. It is developed by an individual based in Madrid, Spain, who is the data controller. This policy explains what data the app uses, why, and your rights.</p>
+    <p>Gastro App helps you discover restaurants open near you, save favorites and plan meals with friends. It is developed by an individual based in Madrid, Spain, who is the data controller. This policy explains what data the app uses, why, and your rights.</p>
 
     <h3>Data we process</h3>
     <table>
       <tr><th>Data</th><th>Purpose</th><th>Where</th></tr>
-      <tr><td>Google account: identifier, name, email and profile photo (only if you sign in)</td><td>Identify you and keep your data under your account, so each person has their own and nothing is lost when changing phones</td><td>Google Firebase Authentication</td></tr>
-      <tr><td>App data: points, level, favorites, plans, shared expenses, names and phone numbers of guests you add, stamps and coupons</td><td>Sync it across your devices</td><td>On your phone and, if you sign in, in Google Cloud Firestore (region europe-southwest1, Madrid)</td></tr>
-      <tr><td>Approximate location (if you allow it)</td><td>Find restaurants within the radius you choose. The position is sent only for the search and is not stored in your account</td><td>Google Play version: Overpass API (OpenStreetMap, server run by FOSSGIS e.V., Germany) and, when you open Google photos, Google Maps Platform; in both cases with the position rounded to about 100 m. Version installed outside Google Play: not sent (it shows sample venues)</td></tr>
-      <tr><td>Google Maps photos and data (Google Play version only, when you open the list or a venue card with photos)</td><td>Show the venue's real photos, rating and opening hours. A Google component inside the app shows them: search area, radius, cuisine type, venue identifier and, for "Elige por mí", the picked venue's name and coordinates. The component itself also sends technical data to Google: phone model and OS, component version, IP address, a component identifier specific to this app, and crash reports</td><td>Google Maps Platform (Places SDK for Android). Google processes this data as an independent controller under its <a href="https://policies.google.com/privacy">Privacy Policy</a>. By using these cards you also agree to the <a href="https://maps.google.com/help/terms_maps/">Google Maps/Google Earth Additional Terms of Service</a></td></tr>
-      <tr><td>App verification (Google Play version only, with Google photos)</td><td>Check that requests come from the genuine app and not a copy, to prevent abuse and costs. Includes app data (package, version, signature) and a device integrity certificate</td><td>Google Firebase App Check and Google Play Integrity</td></tr>
-      <tr><td>Steps (if you turn the counter on; not in the Google Play version)</td><td>Turn steps into points. The count is read from the phone's sensor</td><td>Only on your phone and, as points, in your app data</td></tr>
+      <tr><td>Approximate location (if you allow it): the search centre rounded to about 100 m, the radius and the venue types</td><td>Find restaurants near you. Your exact position stays on the phone: distances are computed in the app. Without permission, the app uses a fixed point in Madrid</td><td>Our intermediate server (Google Cloud Functions, region europe-west1, Belgium), which queries Google Places API with a key that is never in the app. The server does not store your position or the search</td></tr>
+      <tr><td>Google identifiers of the venues you see, open or save</td><td>Show the venue's details, opening hours and photos</td><td>Our intermediate server and Google Places API</td></tr>
+      <tr><td>Venue photos: your IP address and the photo address</td><td>Show the photo. The phone downloads it directly from Google</td><td>Google (lh3.googleusercontent.com)</td></tr>
+      <tr><td>Google Maps data: name, rating, opening hours, photos and photo authors</td><td>Show you the venue. We do not store this data: it is requested again each time and only kept in memory while you use the app</td><td>Google Maps Platform (Places API). Google processes the data it receives as an independent controller under its <a href="https://policies.google.com/privacy">Privacy Policy</a>. By using the app you also agree to the <a href="https://maps.google.com/help/terms_maps/">Google Maps/Google Earth Additional Terms of Service</a></td></tr>
+      <tr><td>Your area name and the text you type in "Buscar en otra zona" (only when you press Buscar)</td><td>Show your area name in the header and turn the typed place into coordinates</td><td>Android's geocoding service (a system service of Google Play services). We do not store it</td></tr>
+      <tr><td>App verification: package, version, signature and a device integrity certificate</td><td>Check that requests come from the genuine app and not a copy, to prevent abuse and costs</td><td>Google Firebase App Check and Google Play Integrity</td></tr>
+      <tr><td>Google account: identifier, name, email and profile photo (only if you sign in)</td><td>Identify you and keep your data under your account, so nothing is lost when changing phones</td><td>Google Firebase Authentication</td></tr>
+      <tr><td>App data: favorites (only each venue's Google identifier), plans with their amounts, names and phone numbers of guests you add, and settings</td><td>Keep it and, if you sign in, sync it across your devices</td><td>On your phone and, if you sign in, in Google Cloud Firestore (region europe-southwest1, Madrid)</td></tr>
       <tr><td>A contact you pick from your address book</td><td>Add a guest to a plan. The app only reads the contact you select, never the whole address book</td><td>In your app data</td></tr>
-      <tr><td>IP address and technical request data</td><td>Check whether a new version of the app is available (only in the version installed outside Google Play)</td><td>GitHub</td></tr>
+      <tr><td>Technical logs of requests to the intermediate server (IP address, time, result)</td><td>Security and error diagnosis. They do not include your position or your account</td><td>Google Cloud Logging, deleted after 30 days</td></tr>
     </table>
 
     <h3>What we do not do</h3>
     <ul>
       <li>We do not sell your data. It is only sent to the services in the table above, so the app can work.</li>
       <li>No advertising or ad tracking.</li>
-      <li>No third-party analytics.</li>
+      <li>No third-party analytics or crash reporting.</li>
+      <li>We do not store your position or your search history.</li>
     </ul>
 
     <h3>Legal basis</h3>
-    <p>Performance of the service you request by using the app (Art. 6(1)(b) GDPR) and your consent for the optional location, physical activity and contacts permissions (Art. 6(1)(a) GDPR), which you can withdraw at any time in Android settings.</p>
+    <p>Performance of the service you request by using the app (Art. 6(1)(b) GDPR), our legitimate interest in protecting the service against abuse (app verification and technical logs, Art. 6(1)(f) GDPR) and your consent for the optional location and contacts permissions (Art. 6(1)(a) GDPR), which you can withdraw at any time in Android settings.</p>
 
     <h3>Processors</h3>
-    <p>Google (Firebase Authentication, Cloud Firestore and Firebase App Check) acts as data processor. For Google Maps Platform, Google is an independent controller of the data it receives. In the Google Play version, restaurant searches use OpenStreetMap through the Overpass API and venue photos are shown by Google Maps. Account data is stored in the European Union. Google may process data outside the EU under Standard Contractual Clauses. GitHub serves app updates.</p>
+    <p>Google (Firebase Authentication, Cloud Firestore, Firebase App Check, Cloud Functions and Cloud Logging) acts as data processor. For Google Maps Platform, Google is an independent controller of the data it receives. Account data is stored in the European Union. Google may process data outside the EU under Standard Contractual Clauses.</p>
 
     <h3>Retention</h3>
-    <p>Your data is kept while your account exists. If you sign out, it stays in the cloud for when you sign in again. You can delete your account and all its data in the app or as described in <a href="../delete-account/">Delete my account</a>; it is erased within 30 days.</p>
+    <p>Your app data is kept while your account exists. If you sign out, it stays in the cloud for when you sign in again. You can delete your account and all its data in the app (Cuenta &gt; Borrar mi cuenta) or as described in <a href="../delete-account/">Delete my account</a>; it is erased within 30 days.</p>
 
     <h3>Your rights</h3>
     <p>You can request access, rectification, erasure, portability, restriction or objection. To do so, or for any privacy question, write to <a href="mailto:hello@kodebrands.com">hello@kodebrands.com</a> or open a request at <a href="https://github.com/croudloud/gastro-app-releases/issues">github.com/croudloud/gastro-app-releases/issues</a> without including personal data in it. We will reply to verify your account. You can also complain to the Spanish Data Protection Agency (<a href="https://www.aepd.es">aepd.es</a>).</p>
 
-    <h3>Children</h3>
-    <p>The app is not directed at children under 14.</p>
+    <h3>Age</h3>
+    <p>The app is intended for users aged 18 and over.</p>
 
     <h3>Changes</h3>
     <p>If this policy changes, we will update the date above and, for significant changes, notify you in the app.</p>
